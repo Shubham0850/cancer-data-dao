@@ -4,6 +4,7 @@ pragma solidity 0.8.17;
 interface IMedusa {
     function buyListing(uint256 cipherId, uint256[] memory buyerPublicKey)
         external
+        payable
         returns (uint256);
 
     function createListing(
